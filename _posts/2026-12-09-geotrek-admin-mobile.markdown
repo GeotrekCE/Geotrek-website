@@ -13,6 +13,11 @@ ref: post-20261209
   Pensée comme un prolongement de Geotrek-admin sur le terrain, elle vise à faciliter la saisie des données au plus près des interventions, limiter les doubles saisies et fluidifier les échanges entre le terrain et le bureau.
 </p>
 
+<p>
+  <img style="max-width: 100%;" src="{{ site.baseurl }}/assets/img/2026/gtam3.png" title="Interface de Geotrek-admin-mobile">
+</p>
+
+
 <!--more-->
 
 <h2>Un projet issu des besoins de la communauté Geotrek</h2>

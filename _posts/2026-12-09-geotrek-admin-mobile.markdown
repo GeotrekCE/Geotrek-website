@@ -6,17 +6,16 @@ ref: post-20261209
 ---
 
 <h3>
-  La première version de <a href="https://github.com/GeotrekCE/Geotrek-admin/releases/tag/2.125.0"><strong>Geotrek-admin-mobile (GTAM)</strong></a> est disponible ! Présentée à la communauté lors des Rencontres Geotrek 2026 à Millau, cette nouvelle application permet aux agents et gestionnaires de consulter, modifier et créer des données directement depuis leur smartphone ou leur tablette, y compris hors connexion.
+  La première version de <a href="https://github.com/GeotrekCE/Geotrek-admin/releases/tag/2.125.0"><strong>Geotrek-admin-mobile (GTAM)</strong></a> est disponible ! Présentée lors des Rencontres Geotrek 2026 à Millau, cette application permet de consulter, modifier et créer des données sur smartphone ou tablette, y compris hors connexion.
 </h3>
 
 <p>
-  Pensée comme un prolongement de Geotrek-admin sur le terrain, elle vise à faciliter la saisie des données au plus près des interventions, limiter les doubles saisies et fluidifier les échanges entre le terrain et le bureau.
+  Pensée comme un prolongement de Geotrek-admin, elle facilite la saisie sur le terrain, limite les doubles saisies et fluidifie les échanges entre le terrain et le bureau.
 </p>
 
 <p>
-  <img style="max-width: 100%;" src="{{ site.baseurl }}/assets/img/2026/gtam3.png" title="Interface de Geotrek-admin-mobile">
+  <img style="max-width: 70%;" src="{{ site.baseurl }}/assets/img/2026/gtam3.png" title="Interface de Geotrek-admin-mobile">
 </p>
-
 
 <!--more-->
 

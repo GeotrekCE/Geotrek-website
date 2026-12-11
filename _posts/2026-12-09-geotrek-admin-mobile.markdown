@@ -70,7 +70,7 @@ ref: post-20261209
 </p>
 
 <h2>Une première version appelée à évoluer</h2>
-<p>Cette première version constitue une base fonctionnelle qui pourra être enrichie progressivement en fonction des besoins et des retours d'expérience des structures utilisatrices.</p>
+<p>Cette première version constitue une base fonctionnelle qui pourra être enrichie progressivement en fonction des besoins, des projets, des financements et des retours d'expérience des structures utilisatrices.</p>
 <p>Plusieurs pistes d'évolution ont déjà été identifiées ou restent à étudier :</p>
 <ul>
   <li>La configuration des champs affichés dans les formulaires</li>
@@ -80,12 +80,7 @@ ref: post-20261209
   <li>L'amélioration de la gestion des conflits de synchronisation</li>
   <li>L'ouverture à de nouveaux modules, comme les chantiers, les points d'intérêt (POI) ou les événements</li>
 </ul>
-<p>Ces évolutions pourront être discutées et priorisées collectivement au sein de la communauté Geotrek.</p>
-
-<h2>Contribuez aux prochaines évolutions de Geotrek-admin-mobile !</h2>
-<p>Les structures utilisatrices sont invitées à expérimenter cette première version et à partager leurs retours d'expérience, les difficultés rencontrées et leurs suggestions d'amélioration.</p>
-<p>Ces contributions permettront d'alimenter les réflexions collectives et d'orienter les prochaines évolutions de l'application au regard des usages réels sur le terrain.</p>
-<p>Les retours peuvent être partagés dans <a href="https://docs.numerique.gouv.fr/docs/6d82e4e0-6634-4389-95de-a1258efc89cc/" target="_blank" rel="noopener">l'espace collaboratif dédié aux évolutions de Geotrek-admin-mobile</a> ou directement sur le <a href="https://github.com/GeotrekCE/Geotrek-admin/issues" target="_blank" rel="noopener">dépôt GitHub de Geotrek-admin</a>.</p>
+<p>N'hésitez pas à partager vos retours directement sur le <a href="https://github.com/GeotrekCE/Geotrek-admin/issues" target="_blank" rel="noopener">dépôt GitHub de Geotrek-admin</a> si vous avez des questions, propositions ou projets.</p>
 
 <h2>Ressources pour aller plus loin</h2>
 <ul>
@@ -94,6 +89,5 @@ ref: post-20261209
   <li><a href="https://geotrek.ecrins-parcnational.fr/rencontres/2026/ateliers/Atelier-1C-Geotrek-admin-mobile.pdf" target="_blank" rel="noopener">Présentation de Geotrek-admin-mobile aux Rencontres Geotrek 2026</a></li>
   <li><a href="https://geotrek.ecrins-parcnational.fr/ressources/gt/16-gta-mobile/2026-04-30-GTAM-Synthese-Conception-v1.pdf" target="_blank" rel="noopener">Synthèse de conception technique et fonctionnelle</a></li>
   <li><a href="https://geotrek.ecrins-parcnational.fr/ressources/gt/16-gta-mobile/2026-04-GTAM-ADR.pdf" target="_blank" rel="noopener">Enregistrement de décision architecturale (ADR)</a></li>
-  <li><a href="https://docs.numerique.gouv.fr/docs/6d82e4e0-6634-4389-95de-a1258efc89cc/" target="_blank" rel="noopener">Espace collaboratif de recueil des retours utilisateurs</a></li>
   <li><a href="https://github.com/GeotrekCE/Geotrek-admin/issues" target="_blank" rel="noopener">Dépôt GitHub de Geotrek-admin</a></li>
 </ul>

@@ -24,6 +24,8 @@ Pour sauvegarder les modifications, un nouvel article ou la suppression d'un art
 
  ![](assets/img/tuto/step-3.png)
 
+#### Vérification d'un pair (PR)
+Afin de mieux suivre les changements sur le dépôt, une fois le commit effectué la création d'une branche et d'une Pull Request (PR) est privilégiée.
 
 ### Nommage des fichiers
 
